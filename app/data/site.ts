@@ -42,6 +42,7 @@ export const skills: Skill[] = [
   { id: 'html', title: 'HTML 5', icon: '/img/icons/html.svg', group: 'frontend' },
   { id: 'css', title: 'CSS 3', icon: '/img/icons/css.svg', group: 'frontend' },
   { id: 'js', title: 'JavaScript', icon: '/img/icons/js.svg', group: 'frontend' },
+  { id: 'ts', title: 'TypeScript', icon: '/img/icons/typescript.svg', group: 'frontend' },
   { id: 'vue', title: 'Vue.js', icon: '/img/icons/vue.svg', group: 'frontend' },
   { id: 'nuxt', title: 'Nuxt', icon: '/img/icons/nuxt.svg', group: 'frontend' },
   { id: 'alpine', title: 'Alpine.js', icon: '/img/icons/alpinejs.svg', group: 'frontend' },
@@ -376,7 +377,7 @@ export const cvExperience: CvExperience[] = [
       'Scaled SEO for a product with a large number of pages using sitemap splitting, feeds and structured data; upgraded PHP/Laravel and tuned queues.',
     ],
     technologies:
-      'PHP, Laravel, Laravel Octane, Hypervel, Vue.js, Nuxt, PostgreSQL, Redis, Algolia, Laravel Horizon, WebSockets, NATS, Docker, Linux, Nginx, PM2, CI/CD, PHPUnit.',
+      'PHP, Laravel, Laravel Octane, Hypervel, Vue.js, Nuxt, TypeScript, PostgreSQL, Redis, Algolia, Laravel Horizon, WebSockets, NATS, Docker, Linux, Nginx, PM2, CI/CD, PHPUnit.',
   },
   {
     company: 'Elite Dev Squad',
