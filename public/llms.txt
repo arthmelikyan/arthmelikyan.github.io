@@ -1,0 +1,49 @@
+# Arthur Melikyan
+
+> Senior PHP / Laravel Engineer with 7+ years of experience building reliable web applications, fast REST APIs, AI integrations, and high-performance backends. Based in Gyumri, Armenia; open to remote roles and relocation.
+
+## About
+
+I am a Senior PHP / Laravel Engineer building production web applications since 2018. My work spans backend architecture, API performance optimization, multi-provider AI integrations, payment flows, full-stack Vue.js/Nuxt frontends, and Linux server tuning.
+
+Key highlights:
+- Built 12+ AI integrations (OpenAI, Anthropic Claude, Google Gemini, Mistral, Midjourney, Leonardo, fal.ai, ElevenLabs, Suno) behind a unified interface.
+- Made selected production API endpoints 20x+ faster via query tuning, payload reduction, Redis caching, and Laravel Octane.
+- Delivered PCI-aware payment integrations, webhook retry handling, and idempotent transaction flows.
+- Experienced with microservices (Hypervel, NATS), real-time WebSockets, TDD (PHPUnit, Pest), SOLID principles, and Agile/Scrum teams.
+
+## Tech Stack
+
+- **Backend**: PHP, Laravel, Laravel Octane, Laravel Horizon, Hypervel, Eloquent ORM, Livewire, Filament, Python, Django, Go
+- **Frontend**: Vue.js, Nuxt, TypeScript, JavaScript, Tailwind CSS, Alpine.js, HTML5, CSS3, Bootstrap
+- **Databases, Cache & Search**: PostgreSQL, MySQL, Redis, Algolia, ClickHouse
+- **DevOps & Infrastructure**: Docker, Linux, Nginx, Caddy, Apache, Google Cloud, DigitalOcean, Git, CI/CD (GitHub Actions)
+- **Architecture & Practices**: System design, REST API design, Microservices, Event-driven architecture (NATS), WebSockets, SOLID principles, Agile/Scrum
+- **Testing**: PHPUnit, Pest, Unit testing, TDD
+
+## Work Experience
+
+- **YouWish.no** — Full-Stack Engineer (Contract), Norway (Remote) (Sep 2026 – Nov 2026): Short-term contractor; integrated external APIs, fixed production bugs, and redesigned supplier portals using PHP, Laravel, Vue.js, Tailwind CSS, MySQL, and Docker.
+- **Hyperspace.ai** — Senior Full-Stack Engineer (PHP/Laravel), Remote (Apr 2024 – Jul 2026): Accelerated API endpoints 20x+, led 12+ AI provider integrations behind a shared interface, built streaming text/image/audio/voice tools, and scaled SEO. Included a concurrent Backend Engineer assignment at affiliated **Lovel.ai** (Jan 2026 – Apr 2026) across 10+ Hypervel microservices, payments, Redis caching, and NATS messaging.
+- **Elite Dev Squad** — Senior Laravel Full-Stack Developer, Yerevan (Hybrid) (Nov 2021 – Feb 2024): Built business-management software, scalable Laravel rebuilds, large-file handling, external APIs, and GitHub Actions CI/CD.
+- **Code Alliance** — Laravel Developer, Yerevan (Aug 2021 – Nov 2021): Built CRM systems, dashboards, and automated queued bank-transaction processing.
+- **Aist Global** — Laravel Full-Stack Developer, Yerevan (Mar 2021 – Aug 2021): Built an online learning platform, a Lottie animation marketplace, and published a reusable quiz Composer package on Packagist.
+- **Brain Fors** — PHP/Laravel Full-Stack Developer, Gyumri (Nov 2018 – Mar 2021): Built and launched an e-sports platform using Riot and Valve APIs with ELO tournaments, real-time chat, and mobile/shop REST APIs.
+
+## Featured Projects
+
+- [Hyperspace.ai](https://hyperspace.ai/): Consumer AI platform where I accelerated selected API endpoints 20x+ with Laravel Octane and caching, led 12+ AI provider integrations behind one shared interface, and built streaming text, image, audio, and voice tools (PHP, Laravel, Laravel Octane, Vue.js, Nuxt, TypeScript, PostgreSQL, Redis, Algolia, WebSockets).
+- [AutoPass](https://autopass.am/): Free educational website for learning traffic rules, road signs, and preparing for driving license exams (PHP, Laravel, Filament, Nuxt, Vue.js, Tailwind CSS, Caddy).
+
+## Pages & Resources
+
+- [Portfolio & Home](https://arthmelikyan.github.io/): Overview, skills, work history, and project portfolio.
+- [Online CV](https://arthmelikyan.github.io/cv): Full structured curriculum vitae.
+- [Downloadable CV (PDF)](https://arthmelikyan.github.io/Arthur_Melikyan_Senior_PHP_Laravel_Engineer_CV.pdf): Print-ready 2-page PDF resume.
+
+## Contact
+
+- Email: arthmelikyan@gmail.com
+- GitHub: https://github.com/arthmelikyan
+- LinkedIn: https://www.linkedin.com/in/arthmelikyan
+- Telegram: https://t.me/arthmelikyan

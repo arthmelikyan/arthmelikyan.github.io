@@ -46,7 +46,7 @@ for (const [file, path] of [['index.html', '/'], ['cv/index.html', '/cv']]) {
   assert.equal(person.alumniOf, undefined, 'Do not describe former employers as schools')
   assert.equal(person.subjectOf.url, `${origin}${pdf}`)
   const body = html.split('<body')[1].replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '')
-  for (const term of ['Hyperspace.ai', 'Lovel.ai', 'PostgreSQL', 'Redis', 'remote']) {
+  for (const term of ['YouWish.no', 'Hyperspace.ai', 'Lovel.ai', 'PostgreSQL', 'Redis', 'remote']) {
     assert.ok(body.includes(term), `${path}: readable ${term}`)
   }
   assert.ok(body.includes(`href="${pdf}"`), `${path}: PDF link`)
@@ -72,4 +72,5 @@ assert.match(robots, /User-agent: \*/)
 assert.doesNotMatch(robots, /Disallow:\s*\/\s*(?:\n|$)/)
 assert.ok(robots.includes(`Sitemap: ${origin}/sitemap.xml`))
 assert.ok(existsSync(`${root}${pdf}`))
-console.log('SEO checks passed: static content, profile data, metadata, images, robots, sitemap and CV links.')
+assert.ok(existsSync(`${root}/llms.txt`), 'llms.txt must be published at site root')
+console.log('SEO checks passed: static content, profile data, metadata, images, robots, sitemap, llms.txt and CV links.')

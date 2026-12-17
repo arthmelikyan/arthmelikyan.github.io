@@ -156,7 +156,7 @@ const groupedSkills = skillGroups
 
 @page {
   size: A4;
-  margin: 12mm 16mm;
+  margin: 9.5mm 14mm;
 }
 </style>
 
@@ -167,9 +167,9 @@ const groupedSkills = skillGroups
   background: #ffffff;
   width: 210mm;
   margin: 0 auto;
-  padding: 12mm 16mm;
-  font-size: 10pt;
-  line-height: 1.44;
+  padding: 9.5mm 14mm;
+  font-size: 9.2pt;
+  line-height: 1.34;
   -webkit-font-smoothing: antialiased;
   font-kerning: none;
   font-variant-ligatures: none;
@@ -178,34 +178,34 @@ const groupedSkills = skillGroups
 
 /* ---------- Header ---------- */
 .cv-header {
-  margin: 0 0 10pt;
+  margin: 0 0 6pt;
 }
 .name {
-  margin: 0 0 4pt;
-  font-size: 27pt;
+  margin: 0 0 2pt;
+  font-size: 22pt;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.05;
   color: #14161c;
 }
 .role {
-  margin: 0 0 4pt;
-  font-size: 12pt;
+  margin: 0 0 2pt;
+  font-size: 11pt;
   font-weight: 400;
   color: #4a4f5a;
 }
 .availability {
-  margin: 0 0 12pt;
-  font-size: 9.5pt;
+  margin: 0 0 6pt;
+  font-size: 9pt;
   font-weight: 600;
   color: #14161c;
 }
 .accent-rule {
   width: 44pt;
-  height: 3pt;
+  height: 2.5pt;
   background: #fed136;
   border-radius: 2pt;
-  margin: 0 0 10pt;
+  margin: 0 0 6pt;
 }
 .contact {
   margin: 0;
@@ -226,12 +226,12 @@ const groupedSkills = skillGroups
 
 /* ---------- Sections ---------- */
 .section {
-  margin-top: 6pt;
+  margin-top: 4.5pt;
 }
 .section h2 {
-  margin: 0 0 7pt;
-  padding: 0 0 3pt;
-  font-size: 9.5pt;
+  margin: 0 0 4.5pt;
+  padding: 0 0 2pt;
+  font-size: 9pt;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: normal;
@@ -241,57 +241,57 @@ const groupedSkills = skillGroups
 }
 
 .lede {
-  margin: 0 0 7pt;
+  margin: 0 0 4pt;
   color: #1a1d24;
 }
 .lede + .lede {
-  margin-top: 5pt;
+  margin-top: 3pt;
 }
 
 .bullets {
-  margin: 5pt 0 0;
-  padding-left: 14pt;
+  margin: 3pt 0 0;
+  padding-left: 13pt;
   list-style: disc;
 }
 .bullets li {
-  margin: 3pt 0;
+  margin: 1.5pt 0;
   color: #1a1d24;
   break-inside: avoid-page;
 }
 
 /* ---------- Job blocks ---------- */
 .job {
-  margin-top: 10pt;
+  margin-top: 6.5pt;
   break-inside: avoid-page;
 }
 .job:first-of-type {
   margin-top: 0;
 }
 .job-header {
-  margin: 0 0 4pt;
+  margin: 0 0 2.5pt;
   break-after: avoid-page;
 }
 .company-line {
   margin: 0;
-  font-size: 11.5pt;
+  font-size: 10.5pt;
   font-weight: 700;
 }
 .job-role {
-  margin: 2pt 0;
-  font-size: 10pt;
+  margin: 1pt 0;
+  font-size: 9.3pt;
   font-weight: 500;
   color: #4a4f5a;
 }
 .job-context {
-  margin: 0 0 3pt;
+  margin: 0 0 2.5pt;
   padding-left: 6pt;
   border-left: 1.5pt solid #fed136;
   font-style: italic;
   color: #4a4f5a;
 }
 .job-period {
-  margin: 2pt 0 0;
-  font-size: 9.5pt;
+  margin: 1pt 0 0;
+  font-size: 8.8pt;
   font-weight: 600;
   color: #4a4f5a;
   text-align: left;
@@ -299,10 +299,10 @@ const groupedSkills = skillGroups
 
 /* ---------- Technologies line ---------- */
 .tech {
-  margin: 5pt 0 0;
-  font-size: 9.5pt;
+  margin: 3pt 0 0;
+  font-size: 8.8pt;
   color: #4a4f5a;
-  line-height: 1.5;
+  line-height: 1.38;
 }
 .tech-label {
   font-weight: 700;
@@ -311,9 +311,9 @@ const groupedSkills = skillGroups
 
 /* ---------- Skills / education / certifications / languages ---------- */
 .line {
-  margin: 0 0 2.5pt;
+  margin: 0 0 1.8pt;
   color: #1a1d24;
-  line-height: 1.5;
+  line-height: 1.38;
 }
 .line:last-child {
   margin-bottom: 0;

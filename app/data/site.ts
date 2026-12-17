@@ -128,12 +128,36 @@ export const companies: Company[] = [
     role: 'Senior Full-Stack Engineer (PHP/Laravel)',
     note: 'Included a concurrent Backend Engineer assignment at affiliated Lovel.ai (January - April 2026), working across 10+ Hypervel microservices, payments, Redis caching and NATS messaging.',
   },
+  {
+    id: 'youwish',
+    name: 'YouWish.no',
+    logo: '/img/companies/youwish-white.png',
+    logoLight: '/img/companies/youwish.png',
+    dateFrom: 'September 2026',
+    dateTo: 'November 2026',
+    role: 'Full-Stack Engineer (Contract)',
+  },
 ]
 
 const splitTech = (s: string) =>
   s.split(',').map((t) => t.trim().replace(/^#/, '')).filter(Boolean)
 
 export const portfolios: Portfolio[] = [
+  {
+    id: 'autopass',
+    type: 'Educational platform',
+    name: 'AutoPass',
+    url: 'https://autopass.am/',
+    releaseDate: '2026',
+    title: 'AutoPass — Driving License Exam Prep',
+    description:
+      'Free educational website for learning traffic rules, road signs and preparing for driving license exams.',
+    technologies: splitTech(
+      '#PHP, #Laravel, #Filament, #Nuxt, #Vue.js, #Tailwind CSS, #Caddy'
+    ),
+    cover: '/img/portfolio/autopass-cover.jpg',
+    full: '/img/portfolio/autopass-cover.jpg',
+  },
   {
     id: '4business',
     type: 'Online shop',
@@ -171,10 +195,10 @@ export const portfolios: Portfolio[] = [
     title: 'Elaser London',
     description: 'Professional laser hair-removal and skin-care services website.',
     technologies: splitTech(
-      '#HTML, #CSS, #Bootstrap 5, #JavaScript, #jQuery, #Vite, #Alpine.js, #PHP, #Laravel, #Livewire, #Filament'
+      '#HTML, #CSS, #Tailwind CSS, #JavaScript, #Vite, #Alpine.js, #PHP, #Laravel, #Livewire, #Filament'
     ),
     cover: '/img/portfolio/laser-london-cover.png',
-    full: '/img/portfolio/laser-london-full.png',
+    full: '/img/portfolio/laser-london-cover.png',
   },
   {
     id: 'landing',
@@ -364,6 +388,16 @@ export const socials: SocialLink[] = [
 export const cvSummary = 'Senior PHP/Laravel engineer with {years}+ years building web applications, REST APIs and AI integrations. Improved API performance through database tuning and caching. Experienced in PostgreSQL, MySQL, Redis, PCI-aware payments, automated testing, and Linux server setup and tuning with Nginx, Apache and queue workers.'
 
 export const cvExperience: CvExperience[] = [
+  {
+    company: 'YouWish.no',
+    role: 'Full-Stack Engineer (Contract)',
+    location: 'Norway (Remote)',
+    period: 'Sep 2026 - Nov 2026',
+    achievements: [
+      'Integrated external APIs, resolved bugs and redesigned supplier portals during a short-term contract engagement.',
+    ],
+    technologies: 'PHP, Laravel, Vue.js, Tailwind CSS, MySQL, Docker.',
+  },
   {
     company: 'Hyperspace.ai',
     role: 'Senior Full-Stack Engineer (PHP/Laravel)',

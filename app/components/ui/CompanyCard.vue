@@ -25,7 +25,20 @@ defineProps<{ company: Company; current?: boolean }>()
         height="96"
         loading="lazy"
         decoding="async"
-        class="max-h-16 max-w-[150px] object-contain transition-transform duration-300 group-hover:scale-105"
+        :class="[
+          'max-h-16 max-w-[150px] object-contain transition-transform duration-300 group-hover:scale-105',
+          company.logoLight && 'logo-dark-only',
+        ]"
+      />
+      <img
+        v-if="company.logoLight"
+        :src="company.logoLight"
+        :alt="`${company.name} logo`"
+        width="160"
+        height="96"
+        loading="lazy"
+        decoding="async"
+        class="logo-light-only max-h-16 max-w-[150px] object-contain transition-transform duration-300 group-hover:scale-105"
       />
     </div>
     <div class="text-center">

@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process'
 // Poppler checks the actual PDF, independently of Chromium's HTML rendering.
 // Install Poppler (brew install poppler / apt install poppler-utils) first.
 const file = 'public/Arthur_Melikyan_Senior_PHP_Laravel_Engineer_CV.pdf'
-const employers = ['Hyperspace.ai', 'Elite Dev Squad', 'Code Alliance', 'Aist Global', 'Brain Fors']
+const employers = ['YouWish.no', 'Hyperspace.ai', 'Elite Dev Squad', 'Code Alliance', 'Aist Global', 'Brain Fors']
 for (const mode of [[], ['-layout'], ['-raw']]) {
   const extracted = execFileSync('pdftotext', [...mode, file, '-'], { encoding: 'utf8' })
   const text = extracted.replace(/\s+/g, ' ')

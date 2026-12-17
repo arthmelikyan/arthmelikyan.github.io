@@ -17,6 +17,7 @@ export type Company = {
   id: string
   name: string
   logo: string
+  logoLight?: string
   dateFrom: string
   dateTo: string | 'Present'
   role?: string
